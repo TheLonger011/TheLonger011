@@ -51,11 +51,6 @@ Hi, I'm <a href="http://" target="_blank">Artemiu Verne</a>
 <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
 </a>
 </p>
-
-### 📍 Locate
-
-**Russian Federation / Germany**
-
 </td>
 
 <!-- ABOUT ME -->
@@ -71,6 +66,11 @@ I've been learning and working with **Go for 1+ year** independently.
 
 Focused on **backend development**, databases,
 Docker and Linux.
+
+
+### 📍 Locate
+
+**Russian Federation / Germany**
 
 </td>
 
