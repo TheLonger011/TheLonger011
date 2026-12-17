@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1>
-Hi, I'm <a href="http://" target="_blank">Artemiu</a>
+Hi, I'm <a href="http://" target="_blank">Artemiu Verne</a>
 <img src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif" width="85" />
 <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/>
 </h1>
@@ -29,7 +29,11 @@ Hi, I'm <a href="http://" target="_blank">Artemiu</a>
 ### Stack
 
 <p>
-<img src="https://skillicons.dev/icons?i=go,postgres,docker,git,bash&theme=dark" />
+<img src="https://skillicons.dev/icons?i=go,java,bash&theme=dark" />
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,docker,git&theme=dark" />
 </p>
 
 <p>
@@ -61,7 +65,7 @@ Hi, I'm <a href="http://" target="_blank">Artemiu</a>
 
 ### About me
 
-**Junior Go Developer** 
+**Junior Go/java Developer** 
 
 18 years old.
 
