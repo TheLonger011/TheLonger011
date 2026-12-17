@@ -50,8 +50,6 @@ Hi, I'm <a href="http://" target="_blank">Artemiu Verne</a>
 <a href="https://t.me/Thelonger011">
 <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
 </a>
-
-<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white">
 </p>
 
 ### 📍 Locate
